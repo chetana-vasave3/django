@@ -1,0 +1,15 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>Payments Page</title>
+</head>
+<body>
+    <h1>Payments Details</h1>
+    <ul>
+        {% for payment in payments %}
+        <p>Name: {{payment.customers_name}}</p>
+        <p>Amount: ${{payment.amount}}</p>
+        {% endfor %}
+    </ul>
+</body>
+</html>
